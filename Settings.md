@@ -4,4 +4,4 @@ Functionality:
 * Contact Us
 * Terms and Conditions
 * clear cache
-* update RPi software
+* update RPi software(?)
